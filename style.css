@@ -1,0 +1,29 @@
+body{
+  font-family: "Stack Sans Text", sans-serif;
+}
+
+
+#navcolor {
+    background-color:#d7bbfc;
+}
+
+.carousel-item img {
+    height: 800px;
+    object-fit:cover;
+    width:100%
+}
+
+.carousel-item ::before {
+    content:"";
+    position: absolute;
+    top:0;
+    left:0;
+    height:100%;
+    width:100%; 
+    background:rgba(0,0,0,0.10);
+    z-index:1;
+
+}
+.carousel-caption {
+    z-index:2;
+}
